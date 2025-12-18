@@ -1,0 +1,42 @@
+[INFO] 2025-12-07 07:11:50,950 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:12:32,641 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '議事録のルールについて教えてください。', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:12:35,655 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'main_message': '入力内容に関する情報は、以下のファイルに含まれている可能性があります。', 'main_file_path': './data/MTG議事録/議事録ルール.txt', 'sub_message': 'その他、ファイルありかの候補を提示します。', 'sub_choices': [{'source': './data/MTG議事録/マーケティング/マーケティング.pdf', 'page_number': 2}, {'source': './data/MTG議事録/開発/開発.pdf', 'page_number': 5}, {'source': './data/MTG議事録/教育/教育ミーティング議事録.docx'}]}, 'application_mode': '社内文書検索'}
+[ERROR] 2025-12-07 07:13:13,948 line 77, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: 過去の会話履歴の表示に失敗しました。
+string indices must be integers, not 'str'
+[INFO] 2025-12-07 07:13:31,567 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:13:41,974 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '議事録のルールについて教えてください。', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:13:44,821 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:14:17,879 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '議事録のルールについて教えてください。', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:14:28,883 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'main_message': '入力内容に関する情報は、以下のファイルに含まれている可能性があります。', 'main_file_path': './data/MTG議事録/議事録ルール.txt', 'sub_message': 'その他、ファイルありかの候補を提示します。', 'sub_choices': [{'source': './data/MTG議事録/開発/開発.pdf', 'page_number': 4}]}, 'application_mode': '社内文書検索'}
+[ERROR] 2025-12-07 07:14:54,115 line 77, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: 過去の会話履歴の表示に失敗しました。
+string indices must be integers, not 'str'
+[ERROR] 2025-12-07 07:14:58,197 line 77, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: 過去の会話履歴の表示に失敗しました。
+string indices must be integers, not 'str'
+[ERROR] 2025-12-07 07:15:07,767 line 77, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: 過去の会話履歴の表示に失敗しました。
+string indices must be integers, not 'str'
+[INFO] 2025-12-07 07:15:17,072 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:15:20,861 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:15:22,849 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'answer': '\n    入力内容と関連する社内文書が見つかりませんでした。\n\n    入力内容を変更してください。\n', 'no_file_path_flg': True}, 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:15:34,136 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:15:41,348 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:15:59,077 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:05,955 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:15,010 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:16:22,057 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:23,372 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:31,698 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:16:36,243 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:37,801 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:16:46,413 line 53, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: アプリが起動されました。
+[INFO] 2025-12-07 07:16:48,911 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:16:49,893 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'answer': '\n    入力内容と関連する社内文書が見つかりませんでした。\n\n    入力内容を変更してください。\n', 'no_file_path_flg': True}, 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:16:53,147 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:16:57,917 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'answer': '\n    入力内容と関連する社内文書が見つかりませんでした。\n\n    入力内容を変更してください。\n', 'no_file_path_flg': True}, 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:17:39,798 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '社員名簿の中から人事部に所属している従業員情報を取り出して一覧化して', 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:17:43,654 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内文書検索', 'answer': '\n    入力内容と関連する社内文書が見つかりませんでした。\n\n    入力内容を変更してください。\n', 'no_file_path_flg': True}, 'application_mode': '社内文書検索'}
+[INFO] 2025-12-07 07:19:03,598 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '株式会社EcoTeeの株主優待を教えて', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:19:13,966 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '### 株式会社EcoTeeの株主優待制度について\n\n株式会社EcoTeeでは、株主の皆さまに感謝の意を表し、以下のような株主優待制度を提供しています。この制度は、環境保護への貢献を促進しながら、株主の皆さまに当社製品やサービスの魅力を直接体験していただける内容となっています。\n\n#### 1. 株主優待の対象者\n- **基準日**: 毎年3月31日および9月30日時点で株主名簿に記載されている株主様。\n- **対象条件**: 基準日現在で、以下の株式保有数に応じた優待を受けられます。\n  - **100株以上**: 基本優待プラン対象\n  - **300株以上**: ゴールド優待プラン対象\n  - **1,000株以上**: プラチナ優待プラン対象\n\n#### 2. 優待内容\n##### (1) 基本優待プラン（100株以上保有）\n- **EcoTee商品引換券**（2,000円相当）\n  - 使用場所: オンラインショップや直営店舗で使用可能。\n  - 対象商品: ベーシックTシャツ、オーガニックアクセサリー、サステナブルバッグなど。\n\nこのように、株主優待制度は株主様にとって魅力的な内容となっており、当社の理念である「衣服を通じて持続可能な未来を創る」を共有していただくための一環となっています。', 'message': '情報源', 'file_info_list': ['./data/会社について/株主優待について.pdf（ページNo.1）']}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:20:33,064 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '人事部に所属している従業員情報を一覧化して', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:20:36,905 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:21:13,527 line 98, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': '環境・エシカルへの取り組みについて教えて', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-07 07:21:37,441 line 142, in <module>, session_id=d17b214eedf44fe5b949ce267abf9734: {'message': {'mode': '社内問い合わせ', 'answer': '### 環境・エシカルへの取り組み\n\n株式会社EcoTeeでは、環境保護とエシカル消費の促進を重要な企業理念として掲げ、以下のような取り組みを行っています。\n\n#### 1. 短期目標\n- **再生可能素材の使用**: 2025年までに全製品を100%再生可能素材に切り替えることを目指しています。これにより、資源の持続可能な利用を促進します。\n\n#### 2. 長期目標\n- **完全サステナブル工場の設立**: 2030年までにCO2排出ゼロの完全サステナブル工場を設立する計画です。この取り組みは、製造プロセスにおける環境負荷を最小限に抑えることを目的としています。\n\n#### 3. 地域雇用の創出\n- **地方工場の設立**: 工場の立地を地方に選定することで、地域活性化を推進し、地域の雇用を創出しています。この取り組みは、地域経済の発展にも寄与します。\n\n#### 4. 教育支援\n- **環境教材の寄付**: 地元の学校に環境教材を寄付し、エシカル消費の啓発活動を実施しています。これにより、次世代への環境意識の向上を図っています。\n\n#### 5. 国際展開\n- **海外市場への拡大**: 特にエシカル意識の高いヨーロッパ地域に注力し、国際展開を計画中です。これにより、グローバルな視点での環境保護活動を推進しています。\n\nこれらの取り組みを通じて、株式会社EcoTeeは持続可能な社会の実現に貢献し、環境への負荷を軽減することを目指しています。', 'message': '情報源', 'file_info_list': ['./data/会社について/環境・エシカルへの取り組み.pdf（ページNo.3）']}, 'application_mode': '社内問い合わせ'}

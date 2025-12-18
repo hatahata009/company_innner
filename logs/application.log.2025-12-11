@@ -1,0 +1,9 @@
+[ERROR] 2025-12-11 12:50:12,367 line 44, in <module>, session_id=036d10ec66d34cdfbe7c6649e1bf1e05: 初期化処理に失敗しました。
+module 'constants' has no attribute 'WEB_URL_LOAD_TARGETS'
+[INFO] 2025-12-11 13:06:08,580 line 53, in <module>, session_id=9ac3b76e9d484418b084e93929b11c73: アプリが起動されました。
+[INFO] 2025-12-11 13:15:09,557 line 53, in <module>, session_id=95eaa5f72c684ec8848d64dc11eeec5f: アプリが起動されました。
+[INFO] 2025-12-11 13:20:01,565 line 53, in <module>, session_id=bf6b90476b604928ad96b85a90784da0: アプリが起動されました。
+[INFO] 2025-12-11 13:23:17,696 line 53, in <module>, session_id=c774163ac49642afbd8b32e5eb6611d5: アプリが起動されました。
+[INFO] 2025-12-11 13:25:39,519 line 53, in <module>, session_id=5437cfb2450b49b2adff9b4abe467239: アプリが起動されました。
+[INFO] 2025-12-11 13:26:14,775 line 98, in <module>, session_id=5437cfb2450b49b2adff9b4abe467239: {'message': '人事部の一覧を作成してください。', 'application_mode': '社内問い合わせ'}
+[INFO] 2025-12-11 13:26:17,791 line 142, in <module>, session_id=5437cfb2450b49b2adff9b4abe467239: {'message': {'mode': '社内問い合わせ', 'answer': '回答に必要な情報が見つかりませんでした。'}, 'application_mode': '社内問い合わせ'}
